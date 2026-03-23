@@ -1,0 +1,9 @@
+deepagents
+langchain
+langgraph
+langchain-openai
+langchain-anthropic
+pydantic
+python-dotenv
+httpx
+beautifulsoup4
